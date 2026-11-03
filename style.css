@@ -1,6 +1,5 @@
 /* General */
-
-@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+/* The Red Hat Display font is now loaded with a <link> in index.html */
 
 * {
     margin: 0;
@@ -24,6 +23,14 @@ p {
 a,
 .btn {
     transition: all 300ms ease;
+}
+
+/* Keyboard focus (visible only when navigating with the keyboard) */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid rgb(53, 53, 53);
+    outline-offset: 4px;
 }
 
 /* Desktop nav */
@@ -84,13 +91,17 @@ a:hover {
     height: 24px;
     width: 30px;
     cursor: pointer;
+    /* it is a <button> now: remove the default button look */
+    background: none;
+    border: none;
+    padding: 0;
 }
 
 .hamburguer-icon span {
     width: 100%;
     height: 2px;
     background-color: black;
-    transition: all 0.3 ease-in-out;
+    transition: all 0.3s ease-in-out;
 }
 
 .menu-links {
@@ -101,7 +112,9 @@ a:hover {
     width: fit-content;
     max-height: 0;
     overflow: hidden;
-    transition: all 0.3 ease-in-out;
+    /* hidden links must not be reachable with the Tab key while the menu is closed */
+    visibility: hidden;
+    transition: max-height 0.3s ease-in-out, visibility 0s linear 0.3s;
 }
 
 .menu-links a {
@@ -111,15 +124,17 @@ a:hover {
     font-size: 1.5rem;
     color: black;
     text-decoration: none;
-    transition: all 0.3 ease-in-out;
+    transition: all 0.3s ease-in-out;
 }
 
-.menu-links li{
+.menu-links li {
     list-style: none;
 }
 
 .menu-links.open {
     max-height: 300px;
+    visibility: visible;
+    transition: max-height 0.3s ease-in-out, visibility 0s;
 }
 
 .hamburguer-icon.open span:first-child {
@@ -132,18 +147,6 @@ a:hover {
 
 .hamburguer-icon.open span:last-child {
     transform: rotate(-45deg) translate(10px, -5px);
-}
-
-.hamburguer-icon span:first-child {
-    transform: none;
-}
-
-.hamburguer-icon span:first-child {
-    opacity: 1;
-}
-
-.hamburguer-icon span:first-child {
-    transform: none;
 }
 
 /* SECTIONS */
@@ -241,8 +244,8 @@ section {
 
 .btn-color-1,
 .btn-color-2:hover {
-background: rgb(53, 53, 53);
-color: white;
+    background: rgb(53, 53, 53);
+    color: white;
 }
 
 .btn-color-1:hover {
@@ -254,17 +257,13 @@ color: white;
 }
 
 .btn-color-2:hover {
-    border: rgb(255, 255, 255)0.1rem solid;
-}
-
-.btn-container {
-    gap: 1rem;
+    border: rgb(255, 255, 255) 0.1rem solid;
 }
 
 /* About section */
 
 #about {
-    position:relative;
+    position: relative;
 }
 
 .about-containers {
@@ -306,12 +305,6 @@ color: white;
 .section-container {
     gap: 4rem;
     height: 80%;
-}
-
-.section_pic-container {
-    height: 400px;
-    width: 400px;
-    margin: auto 0;
 }
 
 /* Experience */

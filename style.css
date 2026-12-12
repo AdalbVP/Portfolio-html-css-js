@@ -423,3 +423,87 @@ footer {
 footer p {
     text-align: center;
 }
+
+
+/* Featured project (RoomPulse) */
+
+.featured-project {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    margin: 2rem 0;
+    padding: 1.5rem;
+    border: rgb(163, 163, 163) 0.1rem solid;
+    border-radius: 2rem;
+    background: rgb(250, 250, 250);
+}
+
+.featured-img {
+    width: 55%;
+    border-radius: 1.25rem;
+    border: rgb(163, 163, 163) 0.1rem solid;
+}
+
+.featured-text {
+    flex: 1;
+    text-align: left;
+}
+
+.featured-text p {
+    margin-bottom: 0.75rem;
+}
+
+.featured-tag {
+    font-weight: 600;
+}
+
+.featured-title {
+    font-size: 2rem;
+    margin: 0.25rem 0 1rem;
+}
+
+.tech-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    list-style: none;
+    margin: 1rem 0 1.5rem;
+}
+
+.tech-list li {
+    padding: 0.25rem 0.75rem;
+    border: rgb(163, 163, 163) 0.1rem solid;
+    border-radius: 2rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: rgb(53, 53, 53);
+}
+
+.featured-btns {
+    justify-content: flex-start;
+}
+
+.featured-note {
+    margin-top: 1rem;
+    font-size: 0.85rem;
+}
+
+@media screen and (max-width: 1200px) {
+    .featured-project {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .featured-img {
+        width: 100%;
+    }
+
+    .featured-text {
+        text-align: center;
+    }
+
+    .tech-list,
+    .featured-btns {
+        justify-content: center;
+    }
+}

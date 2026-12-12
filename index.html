@@ -217,6 +217,46 @@
   <section id="projects">
     <p class="section_text_p1">Browse My Recent</p>
     <h1 class="title">Projects</h1>
+
+    <div class="featured-project">
+      <img src="./assets/project-4.png" alt="RoomPulse board with tickets in each column" class="featured-img">
+      <div class="featured-text">
+        <p class="featured-tag">Featured project</p>
+        <h2 class="featured-title">RoomPulse</h2>
+        <p>
+          A real-time board to track room service orders, built around the real
+          operation of the hotel where I work. Staff can see every active service,
+          how long it has been running and how it was delivered (by hand, on a tray
+          or with a cart), so late orders and forgotten carts are easy to spot.
+        </p>
+        <p>
+          Every device stays in sync through WebSockets, and the server enforces
+          the ticket lifecycle so two people can never act on the same ticket at once.
+        </p>
+        <ul class="tech-list">
+          <li>TypeScript</li>
+          <li>Node.js</li>
+          <li>Express</li>
+          <li>PostgreSQL</li>
+          <li>Prisma</li>
+          <li>Socket.IO</li>
+          <li>React</li>
+          <li>Vitest</li>
+        </ul>
+        <div class="btn-container featured-btns">
+          <button class="btn btn-color-2 project-btn"
+                  onclick="window.open('https://github.com/AdalbVP/RoomPulse', '_blank', 'noopener')">
+            GitHub
+          </button>
+          <button class="btn btn-color-1"
+                  onclick="window.open('https://roompulse-demo.netlify.app', '_blank', 'noopener')">
+            Live Demo
+          </button>
+        </div>
+        <p class="featured-note">The demo runs on free hosting and can take up to a minute to wake up.</p>
+      </div>
+    </div>
+
     <div class="experience-details-container">
       <div class="about-containers">
 
